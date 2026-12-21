@@ -1,0 +1,19 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+checkpoints/
+
+# MovieLens data (license forbids redistribution, see README)
+data/
+
+# Jupyter / macOS
+.ipynb_checkpoints/
+.DS_Store

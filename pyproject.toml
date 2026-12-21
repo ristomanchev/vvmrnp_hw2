@@ -1,0 +1,25 @@
+[project]
+name = "hw-2"
+version = "0.1.0"
+description = "Movie recommendations with Apache Spark ALS on MovieLens 100k"
+readme = "README.md"
+authors = [
+    { name = "Risto Manchev" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "jupyter>=1.1.1",
+    "matplotlib>=3.11.2",
+    "pandas<3",
+    "pyarrow>=26.0.1",
+    "pyspark>=4.3.0",
+    "scikit-surprise>=1.1.5",
+    "seaborn>=0.13.2",
+]
+
+[project.scripts]
+hw-2 = "hw_2:main"
+
+[build-system]
+requires = ["uv_build>=0.13.10,<0.14.0"]
+build-backend = "uv_build"

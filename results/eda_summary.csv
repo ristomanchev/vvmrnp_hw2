@@ -1,0 +1,10 @@
+metric,value
+ratings,100000
+users,943
+movies,1682
+density,6.30%
+sparsity,93.70%
+average rating,3.53
+median ratings per user,65.0
+median ratings per movie,27.0
+share of top 20% movies,64.6%

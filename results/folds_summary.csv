@@ -1,0 +1,6 @@
+fold,train,test,new users,new movies,test ratings of new movies
+u1,80000,20000,0,32,32
+u2,80000,20000,0,34,36
+u3,80000,20000,0,32,36
+u4,80000,20000,0,22,27
+u5,80000,20000,0,32,36
